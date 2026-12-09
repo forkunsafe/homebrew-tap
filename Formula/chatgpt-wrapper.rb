@@ -1,8 +1,8 @@
 class ChatgptWrapper < Formula
   desc "Build and maintain an isolated personal copy of the macOS ChatGPT app"
   homepage "https://github.com/forkunsafe/chatgpt-wrapper"
-  url "https://github.com/forkunsafe/chatgpt-wrapper/releases/download/v1.0.1/chatgpt-wrapper-1.0.1.tar.gz"
-  sha256 "6409dfa1011c72d0fe95914fa0d3e81a2157dca5d3987ef6494dc6681f309aaa"
+  url "https://github.com/forkunsafe/chatgpt-wrapper/releases/download/v1.0.2/chatgpt-wrapper-1.0.2.tar.gz"
+  sha256 "19100fa5fe7e7851961fca6940355104328e6938c16e6d94062d775e3a92b55a"
   license :cannot_represent
 
   depends_on arch: :arm64
